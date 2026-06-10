@@ -24,8 +24,9 @@ public class UserDAO {
                 ps.setString(1, userID);
                 ps.setString(2, password);
                 // Thực thi và lấy kết quả
-                result = ps.executeQuery(sql);
+                result = ps.executeQuery();
                 //buoc 3: doc data trong bien table
+                //Nếu có kết quả, khởi tạo object User
                 while( result.next()){
                     String fullName = result.getString("fullName");
                     String roleID = result.getString("roleID");

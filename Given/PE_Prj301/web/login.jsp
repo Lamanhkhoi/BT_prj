@@ -5,10 +5,13 @@
         <title>Login Page</title>
     </head>
     <body>
-        <p>User:</p>
+        <form action="MainController" method="POST">
+            <p>User:</p>
         <input type="text" placeholder="" name="userlogintxt">
         <p>Password:</p>
         <input type="text" placeholder="" name="userpasswordtxt">
         <button name="loginbutton">Login</button>
+        </form>
+        
     </body>
 </html>

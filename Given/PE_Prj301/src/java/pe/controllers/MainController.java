@@ -34,7 +34,11 @@ public class MainController extends HttpServlet {
         try {
             String action= request.getParameter("action");
             //-----            your code here   --------------------------------
-            
+            if (action == null){
+                url = WELCOME;
+            }else if("Login".equals(action)){
+                url = "LoginController";
+            }
             //-----            your code here   --------------------------------
         } catch (Exception e) {
             log("error at MainController: "+ e.toString());
